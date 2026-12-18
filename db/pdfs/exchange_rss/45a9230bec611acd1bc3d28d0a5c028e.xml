@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--SAIIM V1.0 (22-04-2026)-->
+<xbrli:xbrl xmlns:in-capmkt="http://www.sebi.gov.in/xbrl/2026-03-31/in-capmkt" xmlns:in-capmkt-ent="http://www.sebi.gov.in/xbrl/Schedule_Of_Analysts_Or_Institutional_Investors_Meeting/2026-03-31/in-capmkt/in-capmkt-ent" xmlns:in-capmkt-roles="http://www.sebi.gov.in/xbrl/Schedule_Of_Analysts_Or_Institutional_Investors_Meeting/2026-03-31/in-capmkt-roles" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric" xmlns:in-capmkt-types="http://www.sebi.gov.in/xbrl/2026-03-31/in-capmkt-types" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:net="http://www.xbrl.org/2009/role/net" xmlns:num="http://www.xbrl.org/dtr/type/numeric" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:negated="http://www.xbrl.org/2009/role/negated" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xl="http://www.xbrl.org/2003/XLink"><link:schemaRef xlink:type="simple" xlink:href="in-capmkt-ent-2026-03-31.xsd"/><xbrli:context id="MainI"><xbrli:entity><xbrli:identifier scheme="http://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-12-18</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1"><xbrli:entity><xbrli:identifier scheme="http://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-12-18</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-capmkt:OutcomeOfAnalystsOrInstitutionalInvestorsMeetingAxis"><in-capmkt:OutcomeOfAnalystsOrInstitutionalInvestorsMeetingDomain>OutcomeOfAnalystsOrInstitutionalInvestorsMeetingDomain1</in-capmkt:OutcomeOfAnalystsOrInstitutionalInvestorsMeetingDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context><in-capmkt:NSESymbol contextRef="MainI">YESBANK</in-capmkt:NSESymbol><in-capmkt:NameOfTheCompany contextRef="MainI">YES BANK LIMITED</in-capmkt:NameOfTheCompany><in-capmkt:ScripCode contextRef="MainI">532648</in-capmkt:ScripCode><in-capmkt:MSEISymbol contextRef="MainI">NOTLISTED</in-capmkt:MSEISymbol><in-capmkt:ISIN contextRef="MainI">INE528G01035</in-capmkt:ISIN><in-capmkt:TypeOfAnnouncement contextRef="MainI">New</in-capmkt:TypeOfAnnouncement><in-capmkt:PurposeOfDisclosure contextRef="MainI">Schedule of Analysts or Institutional Investors Meet</in-capmkt:PurposeOfDisclosure><in-capmkt:StageOfMeetingOrCallOrConferenceOrEvent contextRef="MainI">Outcome</in-capmkt:StageOfMeetingOrCallOrConferenceOrEvent><in-capmkt:DateOfReport contextRef="MainI">2026-12-18</in-capmkt:DateOfReport><in-capmkt:TypeOfMeetingForWhichOutcomeIsProvided contextRef="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1">Institutional Investor Meet</in-capmkt:TypeOfMeetingForWhichOutcomeIsProvided><in-capmkt:WhetherPriorIntimationOrScheduleOfMeetingOrCallOrConferenceOrEventWasDisclosedForOutcome contextRef="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1">true</in-capmkt:WhetherPriorIntimationOrScheduleOfMeetingOrCallOrConferenceOrEventWasDisclosedForOutcome><in-capmkt:DateOfPriorIntimationOrScheduleOfMeetingOrCallOrConferenceOrEventWasDisclosedForOutcome contextRef="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1">2026-12-17</in-capmkt:DateOfPriorIntimationOrScheduleOfMeetingOrCallOrConferenceOrEventWasDisclosedForOutcome><in-capmkt:WhetherUnpublishedPriceSensitiveInformationSharedInMeetingOrCallOrConferenceOrEvent contextRef="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1">false</in-capmkt:WhetherUnpublishedPriceSensitiveInformationSharedInMeetingOrCallOrConferenceOrEvent><in-capmkt:WhetherOutcomeOfMeetingIncludesPresentation contextRef="I_OutcomeOfAnalystsOrInstitutionalInvestorsMeeting1">false</in-capmkt:WhetherOutcomeOfMeetingIncludesPresentation><in-capmkt:RemarksForWebsiteDisseminationForOutcomeOfMeeting contextRef="MainI">Please find below the name of Institutional Investors who had attended "Goldman Sachs India Financials Virtual Corporate Day 2026" conference held on December17, 2026, &lt;br /&gt; 
+ &lt;br /&gt; 
+Group meeting - Virtual - 10:00 AM – 11:00 AM &lt;br /&gt; 
+ &lt;br /&gt; 
+1) 3P Investment Managers Pvt Ltd &lt;br /&gt; 
+2) Aditya Birla Sun Life AMC Ltd &lt;br /&gt; 
+3) AR Capital Pte Ltd &lt;br /&gt; 
+4) ARGA Investment Management, LP &lt;br /&gt; 
+5) Arrowpoint Investment Partners (Singapore) Pte Ltd &lt;br /&gt; 
+6) Bajaj Finserv Asset Management Ltd &lt;br /&gt; 
+7) Bajaj Life Insurance Ltd &lt;br /&gt; 
+8) Balyasny Asset Management L.P &lt;br /&gt; 
+9) Citadel International Equities &lt;br /&gt; 
+10) D. E. Shaw &amp; Co., L.P. &lt;br /&gt; 
+11) Dymon Asia Capital Investment Adviser (India) Pvt Ltd &lt;br /&gt; 
+12) Eastspring Investments (Singapore) Ltd &lt;br /&gt; 
+13) Enam Holdings Pvt Ltd &lt;br /&gt; 
+14) Goldman Sachs Asset Management, L.P. &lt;br /&gt; 
+15) Groww Asset Management Ltd &lt;br /&gt; 
+16) Harding Loevner LP &lt;br /&gt; 
+17) Ishana Capital Ltd &lt;br /&gt; 
+18) Jio BlackRock Asset Management Pvt Ltd &lt;br /&gt; 
+19) K3 Funds &lt;br /&gt; 
+20) Kotak Mahindra Asset Management (Singapore) Pte Ltd &lt;br /&gt; 
+21) Kotak Mahindra Life Insurance Company Ltd &lt;br /&gt; 
+22) Man Group Partners LP &lt;br /&gt; 
+23) Millennium Capital (DIFC) Ltd &lt;br /&gt; 
+24) Millennium Capital Management (Singapore) Pte Ltd &lt;br /&gt; 
+25) Optimas Capital Ltd &lt;br /&gt; 
+26) Optiver India Securities Private Ltd &lt;br /&gt; 
+27) Oxbow Capital Management (HK) Ltd &lt;br /&gt; 
+28) Oxbow Capital Management (SG) Pte Ltd &lt;br /&gt; 
+29) Pinpoint Asset Management (Singapore) Pte Ltd &lt;br /&gt; 
+30) Polymer Capital Management (HK) Ltd &lt;br /&gt; 
+31) Premji Invest &lt;br /&gt; 
+32) Putnam Investment Management, LLC &lt;br /&gt; 
+33) Qube Research &amp; Technologies Ltd &lt;br /&gt; 
+34) RBC Global Asset Management (Asia) Ltd &lt;br /&gt; 
+35) Tata AIA Life Insurance Company Ltd &lt;br /&gt; 
+36) The Investment Trust of India Ltd &lt;br /&gt; 
+37) Triveni Capital Investments LP &lt;br /&gt; 
+38) Verition Advisors (Singapore) Pte Ltd &lt;br /&gt; 
+39) Goldman Sachs (India) Securities Pvt Ltd &lt;br /&gt; 
+ </in-capmkt:RemarksForWebsiteDisseminationForOutcomeOfMeeting></xbrli:xbrl>
