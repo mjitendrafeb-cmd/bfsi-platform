@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--ANNAgreement V1.0 (10-04-2026)-->
+<xbrli:xbrl xmlns:in-capmkt="https://www.sebi.gov.in/xbrl/2024-04-30/in-capmkt" xmlns:in-capmkt-ent="https://www.sebi.gov.in/xbrl/Announcement_For_Agreements/2024-04-30/in-capmkt/in-capmkt-ent" xmlns:in-capmkt-roles="https://www.sebi.gov.in/xbrl/Announcement_For_Agreements/2024-04-30/in-capmkt-roles" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric" xmlns:in-capmkt-type="https://www.sebi.gov.in/xbrl/2024-04-30/in-capmkt-types" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:net="http://www.xbrl.org/2009/role/net" xmlns:num="http://www.xbrl.org/dtr/type/numeric" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:negated="http://www.xbrl.org/2009/role/negated" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xl="http://www.xbrl.org/2003/XLink"><link:schemaRef xlink:type="simple" xlink:href="in-capmkt-ent-2024-04-30.xsd"/><xbrli:context id="MainD"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2026-12-31</xbrli:startDate><xbrli:endDate>2026-12-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="MainI"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-12-31</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id="D_PartiesOfTheAgreement1"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2026-12-31</xbrli:startDate><xbrli:endDate>2026-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-capmkt:PartiesOfTheAgreementAxis"><in-capmkt:PartiesOfTheAgreementDomain>PartiesOfTheAgreementDomain1</in-capmkt:PartiesOfTheAgreementDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="I_PartiesOfTheAgreement1"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-12-31</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-capmkt:PartiesOfTheAgreementAxis"><in-capmkt:PartiesOfTheAgreementDomain>PartiesOfTheAgreementDomain1</in-capmkt:PartiesOfTheAgreementDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="D_PartiesOfTheAgreement2"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2026-12-31</xbrli:startDate><xbrli:endDate>2026-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-capmkt:PartiesOfTheAgreementAxis"><in-capmkt:PartiesOfTheAgreementDomain>PartiesOfTheAgreementDomain2</in-capmkt:PartiesOfTheAgreementDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="I_PartiesOfTheAgreement2"><xbrli:entity><xbrli:identifier scheme="https://www.sebi.gov.in/in-capmkt/ScripCode">532648</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-12-31</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="in-capmkt:PartiesOfTheAgreementAxis"><in-capmkt:PartiesOfTheAgreementDomain>PartiesOfTheAgreementDomain2</in-capmkt:PartiesOfTheAgreementDomain></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:unit id="pure"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit><xbrli:unit id="shares"><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unit><in-capmkt:NameOfTheCompany contextRef="MainI">YES Bank Limited</in-capmkt:NameOfTheCompany><in-capmkt:NSESymbol contextRef="MainI">YESBANK</in-capmkt:NSESymbol><in-capmkt:TypeOfAnnouncement contextRef="MainI">New</in-capmkt:TypeOfAnnouncement><in-capmkt:TypeOfAgreement contextRef="MainI">Shareholder agreements</in-capmkt:TypeOfAgreement><in-capmkt:StageOfAgreement contextRef="MainI">Execution of agreement</in-capmkt:StageOfAgreement><in-capmkt:AgreementsEnteredIntoBy contextRef="MainD">Others</in-capmkt:AgreementsEnteredIntoBy><in-capmkt:DetailsOfOtherAgreementsEnteredIntoBy contextRef="MainD">Listed Entity and Shareholder</in-capmkt:DetailsOfOtherAgreementsEnteredIntoBy><in-capmkt:WhetherEventOrInformationDisclosedIsAnOutcomeOfBoardMeeting contextRef="MainD">true</in-capmkt:WhetherEventOrInformationDisclosedIsAnOutcomeOfBoardMeeting><in-capmkt:DateOfOccurrenceOfEvent contextRef="MainI">2026-12-30</in-capmkt:DateOfOccurrenceOfEvent><in-capmkt:TimeOfOccurrenceOfEvent contextRef="MainD">15:00:00</in-capmkt:TimeOfOccurrenceOfEvent><in-capmkt:WhetherTheListedEntityIsPartyToTheAgreement contextRef="MainD">true</in-capmkt:WhetherTheListedEntityIsPartyToTheAgreement><in-capmkt:DateOfReport contextRef="MainI">2026-12-31</in-capmkt:DateOfReport><in-capmkt:DetailsOfExecutionOfAgreement contextRef="MainI">In connection with the Scheme, the amendment of the existing shareholders’ agreement dated May 9, 2025 between the Acquirer and the Bank (“Existing SHA”), by way of execution of the restated shareholders’ agreement between the Acquirer and the Bank (“Acquirer SHA”), which amends, restates and supersedes the Existing SHA with effect from the completion of the Proposed Transaction</in-capmkt:DetailsOfExecutionOfAgreement><in-capmkt:DateOfBoardOrCommitteeMeetingApprovingTheAgreement contextRef="MainI">2026-12-30</in-capmkt:DateOfBoardOrCommitteeMeetingApprovingTheAgreement><in-capmkt:WhetherProposedOrExecutedAgreementIsInNormalCourseOfBusiness contextRef="MainI">true</in-capmkt:WhetherProposedOrExecutedAgreementIsInNormalCourseOfBusiness><in-capmkt:ImpactOfAgreementOnManagementAndControlOfTheListedEntity contextRef="MainI">In connection with the Scheme,
+the Existing SHA is being amended and restated by the Acquirer SHA, which will supersede it with effect from the completion of the Proposed Transaction. The Existing SHA will continue to apply until then and will
+stand terminated on completion of the Proposed Transaction. The amendment expands the Acquirer’s rights in the Bank, including the right to nominate the majority of directors on the Board, and, together with the Proposed Transaction, will result in the Acquirer acquiring control over the Bank.</in-capmkt:ImpactOfAgreementOnManagementAndControlOfTheListedEntity><in-capmkt:NumberOfPartiesToTheAgreement contextRef="MainI" unitRef="pure" decimals="0">2</in-capmkt:NumberOfPartiesToTheAgreement><in-capmkt:NameOfPartiesOrCounterPartiesOfTheAgreement contextRef="D_PartiesOfTheAgreement1">Sumitomo Mitsui Banking Corporation</in-capmkt:NameOfPartiesOrCounterPartiesOfTheAgreement><in-capmkt:NatureOfThePartiesOfTheAgreement contextRef="I_PartiesOfTheAgreement1">Party entering into the agreement</in-capmkt:NatureOfThePartiesOfTheAgreement><in-capmkt:DetailsOfShareholdingInTheEntityWithWhomTheAgreementIsExecuted contextRef="I_PartiesOfTheAgreement1">Yes</in-capmkt:DetailsOfShareholdingInTheEntityWithWhomTheAgreementIsExecuted><in-capmkt:NumberOfSharesOfPartyOfTheAgreement contextRef="I_PartiesOfTheAgreement1" unitRef="shares" decimals="INF">7814753318</in-capmkt:NumberOfSharesOfPartyOfTheAgreement><in-capmkt:PercentageOfShareholdingOfPartyOfTheAgreement contextRef="I_PartiesOfTheAgreement1" unitRef="pure" decimals="INF">0.2489</in-capmkt:PercentageOfShareholdingOfPartyOfTheAgreement><in-capmkt:WhetherThePartiesToTheAgreementAreRelatedToPromoterOrPromoterGroupOrAssociateOrHoldingOrSubsidiaryOrGroupCompaniesOrDirectorOrKMPAndItsRelativesInAnyManner contextRef="I_PartiesOfTheAgreement1">false</in-capmkt:WhetherThePartiesToTheAgreementAreRelatedToPromoterOrPromoterGroupOrAssociateOrHoldingOrSubsidiaryOrGroupCompaniesOrDirectorOrKMPAndItsRelativesInAnyManner><in-capmkt:NameOfPartiesOrCounterPartiesOfTheAgreement contextRef="D_PartiesOfTheAgreement2">YES Bank Limited</in-capmkt:NameOfPartiesOrCounterPartiesOfTheAgreement><in-capmkt:NatureOfThePartiesOfTheAgreement contextRef="I_PartiesOfTheAgreement2">Party entering into the agreement</in-capmkt:NatureOfThePartiesOfTheAgreement><in-capmkt:DetailsOfShareholdingInTheEntityWithWhomTheAgreementIsExecuted contextRef="I_PartiesOfTheAgreement2">NA</in-capmkt:DetailsOfShareholdingInTheEntityWithWhomTheAgreementIsExecuted><in-capmkt:NumberOfSharesOfPartyOfTheAgreement contextRef="I_PartiesOfTheAgreement2" unitRef="shares" decimals="INF">0</in-capmkt:NumberOfSharesOfPartyOfTheAgreement><in-capmkt:PercentageOfShareholdingOfPartyOfTheAgreement contextRef="I_PartiesOfTheAgreement2" unitRef="pure" decimals="INF">0</in-capmkt:PercentageOfShareholdingOfPartyOfTheAgreement><in-capmkt:WhetherThePartiesToTheAgreementAreRelatedToPromoterOrPromoterGroupOrAssociateOrHoldingOrSubsidiaryOrGroupCompaniesOrDirectorOrKMPAndItsRelativesInAnyManner contextRef="I_PartiesOfTheAgreement2">false</in-capmkt:WhetherThePartiesToTheAgreementAreRelatedToPromoterOrPromoterGroupOrAssociateOrHoldingOrSubsidiaryOrGroupCompaniesOrDirectorOrKMPAndItsRelativesInAnyManner><in-capmkt:DateOnWhichAgreementWasEntered contextRef="MainI">2026-12-30</in-capmkt:DateOnWhichAgreementWasEntered><in-capmkt:PurposeOfEnteringIntoTheAgreement contextRef="MainI">The Acquirer SHA is being entered into in connection with the
+Scheme, and amends and restates the Existing SHA to record the
+rights and obligations of the Acquirer in the Bank with effect from
+the completion of the Proposed Transaction.</in-capmkt:PurposeOfEnteringIntoTheAgreement><in-capmkt:SignificantTermsOfTheAgreementInBriefSpecialRightsLikeRightToAppointDirectorsOrFirstRightToShareSubscriptionInCaseOfIssuanceOfSharesOrRightToRestrictAnyChangeInCapitalStructure contextRef="MainI">(a) Under the Acquirer SHA, the Board of the Bank shall comprise up to
+15 (fifteen) directors. The directors nominated by the Acquirer on the
+Board shall at any and all times comprise majority of the directors
+(including executive directors) (“Acquirer Directors”) on the Board,
+subject to the shareholding thresholds specified below:
+
+1. More than 50% - All the non-independent directors on the Board, other than nominee directors of any other existing shareholder of the Bank (if any in terms of the respective
+existing agreements entered into by
+such other existing shareholder with
+the Bank)
+
+2. Less than or equal to 50% but more than
+or equal to 25% - 3 non-executive directors
+
+3. Less than 25% but more than or equal
+to 15% - 2 non-executive directors
+
+4. Less than 15% but more than or equal
+to 10% - 1 non-executive director 
+
+5. Less than 10% - 0
+
+For as long as the Acquirer holds more than 50% of the share capital of
+the Bank on a fully diluted basis, the Acquirer Directors shall at all times
+comprise a majority of the directors on the Board, including at least 1
+(one) executive director. The quorum for a meeting of the Board shall be
+one-third of its total strength or three (3) directors, whichever is higher.
+The Acquirer shall continue to have the committee representation right
+approved by the shareholders of the Bank at the 21st Annual General
+Meeting held on August 21, 2025, and no shorter notice Board meeting
+may be convened without the consent of at least one Acquirer Director.
+
+(b) The Acquirer shall continue to have the pro-rata pre-emptive right
+to subscribe to equity securities issued by the Bank to maintain its
+proportionate shareholding, as approved by the shareholders of the
+Bank at the 21st Annual General Meeting held on August 21, 2025,
+subject to customary exempt issuances. In addition, to the extent any
+equity securities offered to other shareholders of the Bank are not
+subscribed or paid for in full by them, the Acquirer shall have the
+right to subscribe to such unsubscribed securities (mop up rights),
+subject to applicable law.
+
+(c) The rights of the Acquirer under the Acquirer SHA are subject to a
+fall-away threshold of 10%. Subject to applicable law (including
+receipt of the requisite approvals from the RBI and any other
+governmental authority) and for as long as the Acquirer continues
+to hold more than50% of the total paid-up share capital of the Bank
+(calculated on a fully diluted basis), the Acquirer shall have the right
+to require the Bank to include a reference to ‘SMBC’ in the existing
+name of the Bank. Upon completion of the Proposed Transaction, the
+Acquirer shall be designated as a ‘promoter’ of the Bank.</in-capmkt:SignificantTermsOfTheAgreementInBriefSpecialRightsLikeRightToAppointDirectorsOrFirstRightToShareSubscriptionInCaseOfIssuanceOfSharesOrRightToRestrictAnyChangeInCapitalStructure><in-capmkt:WhetherThereIsAnyIssuanceOrTransferOfSharesToTheParties contextRef="MainI">false</in-capmkt:WhetherThereIsAnyIssuanceOrTransferOfSharesToTheParties><in-capmkt:DetailsAndQuantificationOfTheRestrictionOrLiabilityImposedUponTheListedEntity contextRef="MainD">(a) Under the Acquirer SHA, the Board of the Bank shall comprise up to
+15 (fifteen) directors. The directors nominated by the Acquirer on the
+Board shall at any and all times comprise majority of the directors
+(including executive directors) (“Acquirer Directors”) on the Board,
+subject to the shareholding thresholds specified below:
+
+1. More than 50% - All the non-independent directors on the Board, other than nominee directors of any other existing shareholder of the Bank (if any in terms of the respective
+existing agreements entered into by
+such other existing shareholder with
+the Bank)
+
+2. Less than or equal to 50% but more than
+or equal to 25% - 3 non-executive directors
+
+3. Less than 25% but more than or equal
+to 15% - 2 non-executive directors
+
+4. Less than 15% but more than or equal
+to 10% - 1 non-executive director 
+
+5. Less than 10% - 0
+
+For as long as the Acquirer holds more than 50% of the share capital of
+the Bank on a fully diluted basis, the Acquirer Directors shall at all times
+comprise a majority of the directors on the Board, including at least 1
+(one) executive director. The quorum for a meeting of the Board shall be
+one-third of its total strength or three (3) directors, whichever is higher.
+The Acquirer shall continue to have the committee representation right
+approved by the shareholders of the Bank at the 21st Annual General
+Meeting held on August 21, 2025, and no shorter notice Board meeting
+may be convened without the consent of at least one Acquirer Director.
+
+(b) The Acquirer shall continue to have the pro-rata pre-emptive right
+to subscribe to equity securities issued by the Bank to maintain its
+proportionate shareholding, as approved by the shareholders of the
+Bank at the 21st Annual General Meeting held on August 21, 2025,
+subject to customary exempt issuances. In addition, to the extent any
+equity securities offered to other shareholders of the Bank are not
+subscribed or paid for in full by them, the Acquirer shall have the
+right to subscribe to such unsubscribed securities (mop up rights),
+subject to applicable law.
+
+(c) The rights of the Acquirer under the Acquirer SHA are subject to a
+fall-away threshold of 10%. Subject to applicable law (including
+receipt of the requisite approvals from the RBI and any other
+governmental authority) and for as long as the Acquirer continues
+to hold more than50% of the total paid-up share capital of the Bank
+(calculated on a fully diluted basis), the Acquirer shall have the right
+to require the Bank to include a reference to ‘SMBC’ in the existing
+name of the Bank. Upon completion of the Proposed Transaction, the
+Acquirer shall be designated as a ‘promoter’ of the Bank.
+
+The restrictions are not capable of monetary quantification</in-capmkt:DetailsAndQuantificationOfTheRestrictionOrLiabilityImposedUponTheListedEntity><in-capmkt:OtherDisclosuresRelatedToSuchAgreements contextRef="MainI">The Bank has submitted Stock Exchange Intimation dated December 30, 2026 bearing no. YBL/CS/2026-27/157 containing the detialed information about the Shareholders Agreement </in-capmkt:OtherDisclosuresRelatedToSuchAgreements></xbrli:xbrl>
